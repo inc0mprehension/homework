@@ -118,3 +118,57 @@
 .news-link:hover::after {
 	transform: translateX(5px);
 }
+
+.faq {
+	position: relative;
+}
+
+.faq::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	width: calc(50% - 250px);
+	height: 48px;
+	top: 215px;
+	background: url(../img/decor-icon-large.svg) repeat-x;
+}
+
+.faq-container {
+	display: flex;
+	gap: 28px;
+}
+
+details {
+	margin-bottom: 20px;
+	border-block: 1px solid #d3cbd9;
+}
+
+details[open] summary::after {
+	transform: rotate(180deg);
+}
+
+summary {
+	padding: 20px;
+	list-style: none;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	justify-content: space-between;
+	cursor: pointer;
+}
+
+summary::-webkit-details-marker {
+	display: none;
+}
+
+summary::after {
+	content: "";
+	display: inline-block;
+	width: 17px;
+	height: 22px;
+	background: url(../img/arrow-pointing-down.svg) no-repeat center / cover;
+}
+
+details > p {
+	padding: 0 20px 20px;
+}
